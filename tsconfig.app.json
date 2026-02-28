@@ -1,0 +1,27 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "lib": [
+            "DOM",
+            "DOM.Iterable",
+            "ESNext"
+        ],
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        /* React 18 JSX runtime */
+        "jsx": "react-jsx",
+        /* Strict type checking */
+        "strict": true,
+        "skipLibCheck": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        /* Types for React */
+        "types": [
+            "react",
+            "react-dom"
+        ]
+    },
+    "include": [
+        "src"
+    ]
+}
